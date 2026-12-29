@@ -1,1 +1,27 @@
 /* Add CSS Styling */
+/* 
+* **All odd numbered elements**: a light red/pink background, and a list of fonts containing `Verdana` and `DejaVu Sans` with `sans-serif` as a fallback
+* **The second element**: blue text and a font size of 36px
+* **The third element**: in addition to the styles for all odd numbered elements, add a font size of 24px
+* **The fourth element**: a light green background, a font size of 24px, and bold 
+*/
+
+p.odd, div.odd {
+    background-color: rgb(223, 171, 171);
+    font-family: "Verdana", "DejaVu Sans", "sans-serif";
+}
+
+p#second, div#second {
+    color: blue;
+    font-size: 36px;
+}
+
+p#third, div#third {
+    font-size: 24px;
+}
+
+p#fourth, div#fourth {
+    background-color: rgb(202, 238, 197);
+    font-size: 24px;
+    font-weight: bold;
+}
